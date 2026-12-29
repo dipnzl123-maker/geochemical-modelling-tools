@@ -67,18 +67,80 @@ The project aims to connect whole-rock geochemistry, mineral chemistry, petrogra
 - Testing of reaction pathways against thermodynamic and geochemical constraints.
 - Quantitative evaluation of mineral-scale and whole-rock mass balance.
 
+
 ## 3. Mineral systems of interest
 
-The initial mineralogical scope includes:
+The mineral database is designed to accommodate a diverse range of primary magmatic, late-magmatic and hydrothermal REE-HFSE-bearing phases.
 
-- **Silicate minerals:** amphibole, clinopyroxene, aegirine, feldspars and quartz.
-- **REE-bearing minerals:** allanite, monazite, eudialyte, synchysite and parisite.
-- **HFSE-bearing minerals:** pyrochlore, zircon, eudialyte and vlasovite.
-- **Secondary zirconosilicates:** gittinsite, catapleiite and elpidite.
+### A. Primary and early magmatic phases
+- Monazite
+- Apatite
+- Allanite
+- Eudialyte-group minerals
+- Vlasovite
+- Zircon
 
-Additional mineral phases will be incorporated as their thermodynamic properties and experimental constraints become available.
+### B. Zr-Y-HREE silicates and zirconosilicates
+- Vlasovite
+- Catapleiite
+- Calciocatapleiite
+- Elpidite
+- Gittinsite
+- Zircon
+- Zr-Y-HREE-bearing fluorosilicates
 
-## 4. Computational approach
+### C. REE fluorocarbonates and silicates
+- Bastnasite-(Ce)
+- Bastnasite-(Y)
+- Synchysite
+- Parisite
+- Cerite
+- Allanite
+- Other REE fluorocarbonates
+
+### D. Nb-Ti-Y-REE-bearing oxides
+- Pyrochlore-group minerals
+- Pyrochlore-Ce
+- Polycrase-ceriopyrochlore
+- Nb-rich titanite (sphene)
+- Other Nb-Ti-Y-REE-bearing oxide phases
+
+### E. Chevkinite-group and complex REE minerals
+- Chevkinite-group minerals
+- Cerium-thorium silicates
+- Complex HREE-rich silicates
+- Other compositionally complex REE-bearing phases
+
+### F. Additional mineral groups
+- REE phosphates
+- REE silicates
+- REE fluorocarbonates
+- HFSE oxides and silicates
+- Secondary alteration and replacement minerals
+
+Mineral identification, chemical classification and paragenetic assignment will be maintained as separate attributes. Mineral species and solid-solution compositions will not be assumed from bulk chemistry alone.
+
+## 4. Mineral database and paragenetic classification
+
+The software will progressively develop a mineral database containing:
+
+- Mineral formula and compositional range.
+- Major and trace element site occupancy.
+- REE and HFSE concentrations.
+- Mineral-melt and mineral-fluid partition coefficients.
+- Thermodynamic properties and data sources.
+- Experimental stability fields.
+- Solubility and dissolution constraints.
+- Replacement textures and observed mineral associations.
+- Primary, late-magmatic and hydrothermal interpretations.
+- Analytical and identification confidence.
+
+Different generations of the same mineral species will be treated separately wherever chemical zoning or textural evidence supports this distinction.
+
+Mineral paragenesis will be evaluated using petrographic relationships, mineral chemistry, mass balance, thermodynamic stability and kinetic constraints.
+
+
+## 5. Computational approach
 
 The project will combine custom Python implementations with established geochemical modelling tools and experimentally constrained thermodynamic databases.
 
@@ -91,7 +153,7 @@ Potential integrations include:
 
 All calculations should document their governing equations, thermodynamic datasets, assumptions, parameter sources and applicable temperature-pressure ranges.
 
-## 5. Scientific validation
+## 6. Scientific validation
 
 The software will prioritize:
 
@@ -104,13 +166,13 @@ The software will prioritize:
 
 Equilibrium predictions will not automatically be interpreted as geological reaction sequences. Kinetic constraints, mineral textures and observed replacement relationships must also be considered.
 
-## 6. Development status
+## 7. Development status
 
 Early development.
 
 The initial lithium Rayleigh fractionation calculator is under development. Additional modelling modules will be implemented progressively, with validation against published experimental and natural-system datasets.
 
-## 7. References and scientific foundations
+## 8. References and scientific foundations
 
 - Nikolenko et al. (2024), Magmatic stability of eudialyte-group minerals and element distribution between EGM and peralkaline melts. https://doi.org/10.1016/j.lithos.2024.107839
 - Maciag et al. (2025), Quantification of REE aqua ions and chloride species in aqueous fluids by in situ Raman spectroscopy. https://doi.org/10.1016/j.chemgeo.2025.122684
