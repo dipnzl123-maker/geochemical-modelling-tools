@@ -1,0 +1,29 @@
+
+mineral_name,mineral_group,representative_formula,principal_elements,REE_affinity,HFSE_affinity,genetic_interpretation,data_status,notes
+Allanite,Silicate,(Ce La Ca)2(Al Fe)3(SiO4)3(OH),LREE Fe Ca,High,Low,Magmatic_or_hydrothermal,Reference_required,Compositionally variable
+Monazite,Phosphate,(Ce La Nd Th)PO4,LREE P Th,High,Low,Magmatic_or_hydrothermal,Reference_required,REE phosphate
+Apatite,Phosphate,Ca5(PO4)3(F Cl OH),Ca P F REE,Variable,Low,Magmatic,Reference_required,REE substitutions possible
+Eudialyte,Eudialyte_group,Complex Na Ca Zr silicate,Na Ca Zr Nb REE,High,High,Magmatic,Reference_required,Complex solid solution
+Vlasovite,Zirconosilicate,Na2ZrSi4O11,Na Zr Si,Low,High,Magmatic,Reference_required,Zr silicate
+Catapleiite,Zirconosilicate,Na2ZrSi3O9.2H2O,Na Zr Si,Low,High,Late_magmatic_or_hydrothermal,Reference_required,Hydrous zirconosilicate
+Calciocatapleiite,Zirconosilicate,Ca-bearing Zr silicate,Ca Zr Si,Variable,High,Secondary_possible,Formula_verification_required,Verify species formula and nomenclature
+Elpidite,Zirconosilicate,Na2ZrSi6O15.3H2O,Na Zr Si,Low,High,Late_magmatic_or_hydrothermal,Reference_required,Hydrous zirconosilicate
+Gittinsite,Zirconosilicate,CaZrSi2O7,Ca Zr Si,Low,High,Hydrothermal_or_secondary,Reference_required,Zr silicate
+Zircon,Zirconosilicate,ZrSiO4,Zr Hf Si,Low,High,Magmatic_or_secondary,Reference_required,Hf substitutes for Zr
+Bastnasite-(Ce),Fluorocarbonate,(Ce La)CO3F,LREE F C,High,Low,Hydrothermal_or_magmatic,Reference_required,REE fluorocarbonate
+Bastnasite-(Y),Fluorocarbonate,YCO3F,Y HREE F C,High,Low,Hydrothermal_or_magmatic,Reference_required,Verify actual species identification
+Synchysite-(Ce),Fluorocarbonate,CaCe(CO3)2F,Ca Ce F C,High,Low,Hydrothermal_or_secondary,Reference_required,REE fluorocarbonate
+Parisite-(Ce),Fluorocarbonate,CaCe2(CO3)3F2,Ca Ce F C,High,Low,Hydrothermal_or_secondary,Reference_required,REE fluorocarbonate
+Cerite-(Ce),Silicate,Complex REE Ca Fe silicate,REE Ca Fe Si,High,Low,Magmatic_or_hydrothermal,Reference_required,Complex REE silicate
+Chevkinite-(Ce),Silicate,Complex REE Fe Ti silicate,REE Fe Ti Si,High,High,Magmatic_or_hydrothermal,Reference_required,Chevkinite group
+Pyrochlore_supergroup,Oxide,A2B2O6(O OH F),Nb Ta Ti REE Ca Na,Variable,High,Magmatic_or_secondary,Reference_required,Supergroup not a single species
+Pyrochlore-(Ce),Oxide,Ce2Nb2O6(OH F),Ce Nb,High,High,Magmatic_or_secondary,Formula_verification_required,Idealized end-member representation
+Microlite,Oxide,(Na Ca)2Ta2O6(O OH F),Ta Ca Na,Low,High,Magmatic_or_secondary,Reference_required,Ta-dominant pyrochlore-supergroup mineral
+Polycrase-(Y),Oxide,(Y Ca Ce U Th)(Ti Nb Ta)2O6,Y Ti Nb Ta,High,High,Magmatic_or_secondary,Reference_required,Complex oxide
+Euxenite-(Y),Oxide,(Y Ca Ce U Th)(Nb Ti Ta)2O6,Y Nb Ti,High,High,Magmatic_or_secondary,Reference_required,Complex oxide
+Fergusonite-(Y),Oxide,YNbO4,Y Nb,High,High,Magmatic,Reference_required,Nb-dominant oxide
+Samarskite-(Y),Oxide,Complex Y REE Fe Nb Ta oxide,Y REE Nb Ta,High,High,Magmatic,Reference_required,Compositionally variable
+Aeschynite-(Y),Oxide,(Y Ca REE)(Ti Nb)2O6,Y REE Ti Nb,High,High,Magmatic_or_secondary,Reference_required,Complex oxide
+Titanite,Silicate,CaTiSiO5,Ca Ti Si,Variable,High,Magmatic_or_secondary,Reference_required,Nb REE substitutions possible
+Columbite-group,Oxide,(Fe Mn)(Nb Ta)2O6,Fe Mn Nb Ta,Low,High,Magmatic,Reference_required,Nb Ta fractionation
+Rutile,Oxide,TiO2,Ti,Low,High,Magmatic_or_secondary,Reference_required,Nb Ta substitutions possible
